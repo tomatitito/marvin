@@ -1,0 +1,37 @@
+# Log
+
+## 2026-04-09 | bootstrap | establish wiki and agent conventions
+
+- moved the original concept note into `wiki/reference/`
+- created a project wiki for overview, architecture, operations, decisions, and roadmap
+- added `AGENTS.md` to define how coding agents should use and maintain the wiki
+
+## 2026-04-09 | convention | use tk for ticket tracking
+
+- recorded `tk` as the project ticket system in the overview, roadmap, and agent guide
+
+## 2026-04-09 | operations | define tk and wiki responsibilities
+
+- added a project management operations page describing when to use `tk` versus the wiki
+
+## 2026-04-09 | decision | choose typescript, local postgres, and hello-world slice
+
+- recorded TypeScript as the initial implementation language around Absurd
+- recorded local Postgres as the development database choice
+- defined the first milestone as a CLI-to-workflow pass that always replies with `Hello Jens`
+
+## 2026-04-09 | convention | treat tk dependencies as task ordering
+
+- recorded that actionable ordering should live in `tk` dependency links
+- recorded `tk ready` as the default view for unblocked work
+
+## 2026-04-09 | architecture | capture candidate channel model
+
+- added a channels architecture page covering CLI, web plus Tailscale, and Signal via a dedicated number
+- recorded the guidance to start the first web channel with HTTP and consider WebSockets later if needed
+
+## 2026-04-09 | bootstrap | add initial TypeScript runtime scaffold
+
+- added a Bun-managed TypeScript project with `tsc`, `dotenv`, and Bun tests
+- created shared config loading plus minimal CLI and worker entrypoints
+- documented the local setup and recorded the bootstrap decision
