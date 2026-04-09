@@ -40,3 +40,14 @@
 
 - added Biome linting and `prek` pre-commit hooks
 - configured the commit gate to run `bun run lint` and `bun run test`
+
+## 2026-04-09 | planning | track user-invoked self-update support
+
+- created a ticket for a Marvin update command that can check for and apply updates through Marvin itself
+- recorded self-update as an explicit future capability rather than an autonomous background behavior
+
+## 2026-04-09 | release | automate version-based GitHub releases
+
+- added GitHub Actions workflows for CI and release automation
+- recorded `package.json` version bumps on `main` as the release trigger
+- documented the human and agent publish workflow in the wiki

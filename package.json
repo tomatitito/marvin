@@ -7,10 +7,12 @@
   "packageManager": "bun@1.2.18",
   "scripts": {
     "build": "tsc -p tsconfig.json",
+    "check": "bun run lint && bun run test && bun run build",
     "cli": "bun run src/cli/index.ts",
     "dev": "bun --watch run src/cli/index.ts",
     "hooks:install": "prek install",
     "lint": "biome check .",
+    "release:version": "bun run scripts/release/current-version.mjs",
     "test": "bun test ./tests",
     "worker": "bun run src/worker/index.ts"
   },

@@ -39,7 +39,9 @@ This is the first TDD-backed slice of the codebase. The initial failing test cov
 - `bun test`
 - `bun run test`
 - `bun run build`
+- `bun run check`
 - `bun run cli`
+- `bun run release:version`
 - `bun run worker`
 
 ## Commit Gate
