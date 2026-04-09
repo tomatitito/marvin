@@ -1,0 +1,22 @@
+{
+  "name": "marvin",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Personal assistant runtime scaffold for Marvin",
+  "type": "module",
+  "packageManager": "bun@1.2.18",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "cli": "bun run src/cli/index.ts",
+    "dev": "bun --watch run src/cli/index.ts",
+    "test": "bun test",
+    "worker": "bun run src/worker/index.ts"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.3.0",
+    "typescript": "^5.9.3"
+  }
+}
