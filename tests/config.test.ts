@@ -8,7 +8,7 @@ describe("loadConfig", () => {
     );
   });
 
-  test("defaults MARVIN_ENV to development", () => {
+  test("defaults MARVIN_ENV to dev", () => {
     expect(
       loadConfig({
         env: {
@@ -16,8 +16,25 @@ describe("loadConfig", () => {
         },
       }),
     ).toEqual({
+      absurdQueue: "default",
       databaseUrl: "postgres://marvin:marvin@localhost:5432/marvin",
       marvinEnv: "dev",
+    });
+  });
+
+  test("accepts prod as a supported MARVIN_ENV", () => {
+    expect(
+      loadConfig({
+        env: {
+          DATABASE_URL: "postgres://marvin:marvin@localhost:5432/marvin",
+          ABSURD_QUEUE: "marvin-worker",
+          MARVIN_ENV: "prod",
+        },
+      }),
+    ).toEqual({
+      absurdQueue: "marvin-worker",
+      databaseUrl: "postgres://marvin:marvin@localhost:5432/marvin",
+      marvinEnv: "prod",
     });
   });
 

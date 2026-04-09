@@ -58,3 +58,10 @@
 - added package scripts to start, inspect, stop, and verify the local database
 - updated the CLI and worker to perform a real Postgres connection check on startup
 - aligned the local environment documentation around `MARVIN_ENV=dev`
+
+## 2026-04-09 | runtime | wire absurd into the worker bootstrap
+
+- added the `absurd-sdk` dependency and bundled the Absurd 0.3.0 schema SQL in `vendor/absurd/`
+- added `bun run db:setup:absurd` to apply the schema and create the configured queue
+- extended shared config with `ABSURD_QUEUE`, defaulting to `default`
+- replaced the placeholder worker startup with a real Absurd worker and graceful signal handling
