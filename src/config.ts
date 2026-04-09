@@ -1,5 +1,5 @@
 export {
-  loadConfig,
   type AppConfig,
   type LoadConfigOptions,
+  loadConfig,
 } from "./shared/config.js";

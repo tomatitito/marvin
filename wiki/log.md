@@ -35,3 +35,8 @@
 - added a Bun-managed TypeScript project with `tsc`, `dotenv`, and Bun tests
 - created shared config loading plus minimal CLI and worker entrypoints
 - documented the local setup and recorded the bootstrap decision
+
+## 2026-04-09 | workflow | enforce lint and tests before commit
+
+- added Biome linting and `prek` pre-commit hooks
+- configured the commit gate to run `bun run lint` and `bun run test`

@@ -10,6 +10,8 @@ Describe the current local bootstrap for Marvin's first runnable TypeScript scaf
 - use `tsc` for TypeScript compilation
 - use `dotenv` to load local environment variables
 - use `bun test` for the initial test runner
+- use Biome for linting
+- use `prek` for Git pre-commit hooks
 
 ## Current Layout
 
@@ -32,10 +34,24 @@ This is the first TDD-backed slice of the codebase. The initial failing test cov
 ## Common Commands
 
 - `bun install`
+- `bun run hooks:install`
+- `bun run lint`
 - `bun test`
+- `bun run test`
 - `bun run build`
 - `bun run cli`
 - `bun run worker`
+
+## Commit Gate
+
+Install Git hooks once with `bun run hooks:install`.
+
+The pre-commit hook runs:
+
+- `bun run lint`
+- `bun run test`
+
+Both checks must pass before Git allows the commit to proceed.
 
 ## Local Environment
 
