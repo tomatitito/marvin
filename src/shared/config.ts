@@ -18,12 +18,16 @@ const VALID_ENVS = new Set<MarvinEnv>(["dev", "prod"]);
 
 export function loadConfig(options: LoadConfigOptions = {}): AppConfig {
   const processEnv = { ...(options.env ?? process.env) };
+  const shouldLoadDotenv =
+    options.env === undefined || options.envFile !== undefined;
 
-  loadDotenv({
-    path: options.envFile,
-    processEnv,
-    quiet: true,
-  });
+  if (shouldLoadDotenv) {
+    loadDotenv({
+      path: options.envFile,
+      processEnv,
+      quiet: true,
+    });
+  }
 
   const databaseUrl = requireEnv(processEnv, "DATABASE_URL");
   const marvinEnv = parseMarvinEnv(processEnv.MARVIN_ENV);

@@ -14,6 +14,7 @@
 
 - the TypeScript scaffold now exists with Bun package management, `tsc` compilation, `dotenv` config loading, and Bun tests
 - the shared config module is the first verified code path and is intended to be reused by both the CLI and the worker
+- local Postgres can now be provisioned through Docker Compose, and the runtime checks database connectivity on startup
 - GitHub Actions now validates the repo and can publish a GitHub release from a new `package.json` version on `main`
 
 ## First Useful Milestone

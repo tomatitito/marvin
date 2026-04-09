@@ -1,10 +1,13 @@
 import { loadConfig } from "../config.js";
+import { verifyDatabaseConnection } from "../shared/database.js";
 
-function main(): void {
+async function main(): Promise<void> {
   const config = loadConfig();
+  const database = await verifyDatabaseConnection(config.databaseUrl);
+
   console.log(
-    `Marvin CLI ready (env=${config.marvinEnv}, database=${config.databaseUrl})`,
+    `Marvin CLI ready (env=${config.marvinEnv}, database=${database.currentDatabase})`,
   );
 }
 
-main();
+await main();

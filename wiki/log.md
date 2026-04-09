@@ -51,3 +51,10 @@
 - added GitHub Actions workflows for CI and release automation
 - recorded `package.json` version bumps on `main` as the release trigger
 - documented the human and agent publish workflow in the wiki
+
+## 2026-04-09 | database | provision local postgres for development
+
+- added `compose.yaml` with a local `postgres:18-alpine` service for Marvin development
+- added package scripts to start, inspect, stop, and verify the local database
+- updated the CLI and worker to perform a real Postgres connection check on startup
+- aligned the local environment documentation around `MARVIN_ENV=dev`
